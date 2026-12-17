@@ -1,5 +1,12 @@
 # Changelog
 
+## 1.0.3
+
+- Fix the EdgeDecision add-on stopping at start-up with `AttributeError: 'tokenizers.Tokenizer' object has no
+  attribute 'no_padding'`. tokenizers 1.0.0 changed its Python API, and a fresh install picked it up. The add-on
+  now installs tokenizers below 1.0 (#1, thanks @edouardkleinhans). The integration is version 1.0.3 to stay
+  aligned; it has no changes.
+
 ## 1.0.2 (integration)
 
 - Fix an uncaught `KeyError: 'alarm_at'` when asking about a configured alarm (for example, "C'è una sveglia
